@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deployment1
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      batch: aws
+  template:
+    metadata:
+      labels:
+        batch : aws
+    spec:
+      containers:
+      - name: container1
+        image: lekharaj/docker-repo-5:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80
