@@ -1,7 +1,7 @@
 pipeline {
     agent any
 
-    environment {
+    environment  {
         DOCKER_IMAGE = "prince16605/docker-repo-5"
         IMAGE_TAG = "${BUILD_NUMBER}"
         AWS_REGION = "ap-south-1"
